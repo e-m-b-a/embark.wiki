@@ -1,6 +1,6 @@
 # Welcome to the **EMBA**rk wiki!
 
-## [[Technical Documentation|https://github.com/e-m-b-a/embark/wiki/Technical-Temp]]
+## [[Technical Documentation|https://github.com/e-m-b-a/embark/wiki/Technical_Temp]]
 
 ## [[Build and Deployment Documentation|https://github.com/e-m-b-a/embark/wiki/Build-Deployment_Documentation]]
 
