@@ -47,7 +47,7 @@ DATABASE_PASSWORD=<value of MYSQL_ROOT_PASSWORD>
 DATABASE_HOST=0.0.0.0(or host.docker.internal for windows)
 DATABASE_PORT=3306
 MYSQL_ROOT_PASSWORD=<This should be set>
-MYSQL_DATABASE =<Same as DATABASE_NAME> 
+MYSQL_DATABASE=<Same as DATABASE_NAME> 
 REDIS_HOST=0.0.0.0(or host.docker.internal for windows)
 REDIS_HOST=6379
 ```
