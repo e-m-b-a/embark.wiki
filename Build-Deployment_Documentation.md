@@ -9,9 +9,9 @@
 
 
 ### Initial Setup
-1. Change directory to root of the repository i.e `amos-ss2021-emba-service`
+1. Change directory to root of the repository i.e `embark`
 2. Clone original `emba` repository (`git clone https://github.com/e-m-b-a/emba.git`)
-3. Run `./emba/installer.sh -F` to force install all the dependencies on host. This enables functionalities like CVE Search.  
+3. Run `cd emba && ./installer.sh -F` to force install all the dependencies on host. This enables functionalities like CVE Search.  
 4. Setup docker containers(See below)
 
 ### Updating environment variables
@@ -29,10 +29,6 @@ Refer to `template.env`, you will see the following env variables
 ``` 
 
 We are not maintaining a central copy for now. Till then please main your own copy wherever you setup your dev environment.
-
-
-
-
 
 ### Building and running containers
 
@@ -54,12 +50,12 @@ REDIS_HOST=6379
 3. Bring your containers up  
 `docker-compose up -d`
 
-
 4. Restart your emba container. Since there is no explicit dependency between containers declared in docker-compose file, you might need to restart your emba container.  
 `docker-compose restart emba`
 
 6. How to exec into your emba-django container  
-`docker exec -it amos-ss2021-emba-service_emba_1 bash`
+`docker exec -it embark_emba_1 bash`
+
 
 
 ### Testing Django setup
