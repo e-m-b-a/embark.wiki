@@ -85,5 +85,5 @@ If you change code in the templates or static, just make sure your browser reloa
 
 If you want to run something from inside the container like a shell script to analyze some firmware
 1. Paste that firmware inside directory `embark`
-2. Exec(Enter) into your container with `docker exec -it amos-ss2021-emba-service_emba_1 bash`
+2. Exec(Enter) into your container with `docker exec -it embark_emba_1 bash`
 3. Run your script.
