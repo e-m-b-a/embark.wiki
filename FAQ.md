@@ -8,7 +8,7 @@ A: Nope.
 
 ### Q: I found a bug in *embark*. How can I report it?
 
-A: Great. Fix it and open a pull request or open an issue [here](https://github.com/e-m-b-a/emba/issues).
+A: Great. Fix it and open a pull request or open an issue [here](https://github.com/e-m-b-a/embark/issues).
 
 ***
 
