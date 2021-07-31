@@ -5,3 +5,4 @@ To find out more about the individual functions of embark, installation instruct
 - [[Build and Deployment Documentation (Start here)|https://github.com/e-m-b-a/embark/wiki/Build-Deployment_Documentation]]
 - [[User Documentation|https://github.com/e-m-b-a/embark/wiki/User_Documentation]]
 - [[Technical Documentation|https://github.com/e-m-b-a/embark/wiki/Technical-Documentation]]
+- [[FAQ|https://github.com/e-m-b-a/embark/wiki/FAQ]]
