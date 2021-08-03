@@ -49,7 +49,7 @@ REDIS_HOST=6379
 3. Bring your containers up  
 `docker-compose up -d`
 
-4. Restart your emba container. Since there is no explicit dependency between containers declared in docker-compose file, you might need to restart your emba container.  
+4. Restart your emba container. This step is important to create the database environment!
 `docker-compose restart emba`
 
 6. How to exec into your emba-django container  
