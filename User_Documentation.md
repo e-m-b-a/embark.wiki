@@ -19,7 +19,7 @@ The following sites are accessable:
 Compressed and aggregated data for overview and performance done by emba.
 This includes (but not limited to):
 * Common Vulnerabilities and Exposures - CVEs
-* Binary Protections - CVEs
+* Binary Protections - NX, Canaries, RELRO, ...
 * Architecture and OS Distribution
 * Top strcpy binaries
 * Server Load Graph
