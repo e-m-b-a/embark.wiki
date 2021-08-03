@@ -13,7 +13,7 @@
 3. Run `cd emba && ./installer.sh -F` to force install all the dependencies on host. This enables functionalities like CVE Search.  
 4. Setup docker containers(See below)
 
-### Updating environment variables
+### Updating environment configuration
 Refer to `template.env`, you will see the following env variables
 ```                                                                                                                                                                        1,1           All
 1. DATABASE_NAME: Name of the sql database
