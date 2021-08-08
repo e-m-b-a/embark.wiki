@@ -256,7 +256,7 @@ We use a MySql database as default db of our Django application. It is a part of
 2. As a consequence of point 1,  this database stores locations and respective commands for firmwares.
 3. It also acts as datastore of results after the processing.
 
-#### Setup([Refer to Build Documentation](https://github.com/amosproj/amos-ss2021-emba-service/wiki/Build-Deployment_Documentation))
+#### Setup([Refer to Build Documentation](https://github.com/e-m-b-a/embark/wiki/Build-EMBArk))
 `docker-compose` takes care of all the setup for you with some minimal config required in your `.env` file. Following variables are used to create and access databases in mysql container.
 ```
 DATABASE_NAME=<Name you are going to give your db>
@@ -272,7 +272,7 @@ MYSQL_DATABASE =<Same as DATABASE_NAME>
 ### Redis
 We also use a Redis DB for caching intermediate results and events from various `emba.sh` runs. These events are not persisted permanently.
 Redis is mostly used as queue to store these events till they are pushed to be displayed on frontend through websockets.
-#### Setup([Refer to Build Documentation](https://github.com/amosproj/amos-ss2021-emba-service/wiki/Build-Deployment_Documentation))
+#### Setup([Refer to Build Documentation](https://github.com/e-m-b-a/embark/wiki/Build-EMBArk))
 `docker-compose` takes care of all the setup for you with some minimal config required in your `.env` file. Following variables are required to access redis container.
 ```
 REDIS_HOST=0.0.0.0(or host.docker.internal for docker desktop)
