@@ -44,19 +44,19 @@ DATABASE_PORT=3306
 MYSQL_ROOT_PASSWORD=<This should be set>
 MYSQL_DATABASE=<Same as DATABASE_NAME> 
 REDIS_HOST=0.0.0.0(or host.docker.internal for windows)
-REDIS_HOST=6379
+REDIS_PORT=6379
 ```
-3. Bring your containers up  
+3. Bring your containers up
+
 `docker-compose up -d`
 
 4. Restart your emba container. This step is important to create the needed database environment!
 
 `docker-compose restart emba`
 
-6. How to exec into your emba-django container  
+6. How to exec into your emba-django container
+
 `docker exec -it embark_emba_1 bash`
-
-
 
 ### Testing Django setup
 
