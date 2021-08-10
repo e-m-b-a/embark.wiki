@@ -10,7 +10,7 @@
 ### Initial Setup
 1. Change directory to root of the repository i.e `embark`
 2. Clone original `emba` repository (`git clone https://github.com/e-m-b-a/emba.git`)
-3. Run `cd emba && ./installer.sh -F` to force install all the dependencies on host. This enables functionalities like CVE Search.  
+3. Run `cd emba && sudo ./installer.sh -F` to force install all the dependencies on host. This enables functionalities like CVE Search.  
 4. Setup docker containers(See below)
 
 ### Updating environment configuration
