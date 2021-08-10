@@ -8,10 +8,11 @@
 
 
 ### Initial Setup
-1. Change directory to root of the repository i.e `embark`
-2. Clone original `emba` repository (`git clone https://github.com/e-m-b-a/emba.git`)
-3. Run `cd emba && sudo ./installer.sh -F` to force install all the dependencies on host. This enables functionalities like CVE Search.  
-4. Setup docker containers(See below)
+1. Clone embark github repository i.e `git clone git@github.com:e-m-b-a/embark.git`
+2. Change directory to root of the repository i.e `embark`
+3. Clone original `emba` repository (`git clone https://github.com/e-m-b-a/emba.git`)
+4. Run `cd emba && sudo ./installer.sh -F` to force install all the dependencies on your host. This enables functionalities like CVE Search.  
+5. Setup docker environment (see below)
 
 ### Updating environment configuration
 Refer to `template.env`, you will see the following env variables
