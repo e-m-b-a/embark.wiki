@@ -2,8 +2,8 @@
 
 ### Authentication
 Before accessing EMBArk register yourself with username and password: \
-`curl -XPOST 'http://0.0.0.0:8000/signup' -d '{"email": "test@gmail.com", "password": "test", "confirm_password": "test"}'`
-Then you can enter your credentials to login on the Authentication page.
+`curl -XPOST 'http://0.0.0.0:8000/signup' -d '{"email": "test@gmail.com", "password": "test", "confirm_password": "test"}'` \
+Afterwards you should be able to use your credentials to login on the Authentication page.
 
 <a href="https://ibb.co/93w1250"><img src="https://i.ibb.co/x8mBGTb/Screenshot-2021-07-13-at-17-45-05-Screenshot.png" alt="Screenshot-2021-07-13-at-17-45-05-Screenshot" border="0"></a>
 
