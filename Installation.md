@@ -9,3 +9,9 @@ EMBArk is using EMBA with a lot of other tools in the background. The needed sys
 * Hard disk: 20GB-100GB
 
 ## Automatic installation
+
+To install all necessary applications on the host for EMBArk, you only have to run the install script with root permissions. A first overview of the options is available the installer is started without options:
+
+`cd embark && ./installer.sh`
+
+You can use the -F switch with the installer to run a typical installation with all needed dependencies. We recommend using this for the initial installation. If you are running into issues with your installation you can try the -r switch. This reinstalls all the EMBArk dependencies, EMBA and the complete docker environment.
