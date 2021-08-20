@@ -2,6 +2,7 @@
 - **[Feature overview](https://github.com/e-m-b-a/embark/wiki/Feature-overview)**
 - **[Installation](https://github.com/e-m-b-a/embark/wiki/Installation)**
   - **[Prerequisites](https://github.com/e-m-b-a/embark/wiki/Installation#prerequisites)**
+  - **[Automatic installation](https://github.com/e-m-b-a/embark/wiki/Installation#classic-installation)**
   - **[Build embark](https://github.com/e-m-b-a/embark/wiki/Build-embark)**
 - **[Usage](https://github.com/e-m-b-a/embark/wiki/User-Documentation)**
 - **[Development](https://github.com/e-m-b-a/embark/wiki/EMBArk-internals)**
