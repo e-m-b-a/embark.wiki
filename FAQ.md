@@ -1,6 +1,6 @@
-### Q: Is embark more powerful compared to emba?
+### Q: Is EMBArk more powerful compared to EMBA?
 
-A: Embark and emba are a team. Emba is the backend (doing the firmware testing) and Embark is the intelligent and beautiful enterprise frontend.
+A: EMBArk and emba are a team. EMBA is the backend (doing the firmware testing) and EMBArk is the intelligent and beautiful enterprise frontend.
 
 ***
 
@@ -10,15 +10,15 @@ A: Nope.
 
 ***
 
-### Q: I found a bug in *embark*. How can I report it?
+### Q: I found a bug in *EMBArk*. How can I report it?
 
 A: Great. Fix it and open a pull request or open an issue [here](https://github.com/e-m-b-a/embark/issues).
 
 ***
 
-### Q: I found a bug but have no idea if it is in embark or in emba. What should I do?
+### Q: I found a bug but have no idea if it is in EMBArk or in emba. What should I do?
 
-A: Open an [issue](https://github.com/e-m-b-a/embark/issues) and provide enough details for verification. If it is an emba related issue we will move it for you.
+A: Open an [issue](https://github.com/e-m-b-a/embark/issues) and provide enough details for verification. If it is an EMBA related issue we will move it for you.
 
 ***
 
