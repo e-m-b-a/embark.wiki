@@ -1,1 +1,1 @@
-Todo
+![](https://github.com/e-m-b-a/wiki/images/aggregated_dashboard_01.png)Todo
