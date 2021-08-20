@@ -8,4 +8,4 @@ EMBArk is using EMBA with a lot of other tools in the background. The needed sys
 * Processors: 4-8 CPUs
 * Hard disk: 20GB-100GB
 
-## Classic installation
+## Automatic installation
