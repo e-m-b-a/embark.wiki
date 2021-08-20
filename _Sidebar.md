@@ -1,6 +1,7 @@
 - **[Home](https://github.com/e-m-b-a/embark/wiki)**
 - **[Feature overview](https://github.com/e-m-b-a/embark/wiki/Feature-overview)**
   - **[OS-Support](https://github.com/e-m-b-a/embark/wiki/OS-Support)**
+  - **[Web interface](https://github.com/e-m-b-a/embark/wiki/Web-interface)**
 - **[Installation](https://github.com/e-m-b-a/embark/wiki/Installation)**
   - **[Prerequisites](https://github.com/e-m-b-a/embark/wiki/Installation#prerequisites)**
   - **[Automatic installation](https://github.com/e-m-b-a/embark/wiki/Installation#classic-installation)**
