@@ -1,5 +1,9 @@
 - **[Home](https://github.com/e-m-b-a/embark/wiki)**
 - **[Feature overview](https://github.com/e-m-b-a/embark/wiki/Feature-overview)**
 - **[Installation](https://github.com/e-m-b-a/embark/wiki/Installation)**
+  - **[Prerequisites](https://github.com/e-m-b-a/embark/wiki/Installation#prerequisites)**
+  - **[Build embark](https://github.com/e-m-b-a/embark/wiki/Build-embark)**
+- **[Usage](https://github.com/e-m-b-a/embark/wiki/User-Documentation)**
+- **[Development](https://github.com/e-m-b-a/embark/wiki/EMBArk-internals)**
 - **[FAQ](https://github.com/e-m-b-a/embark/wiki/FAQ)**
 - **[EMBA firmware scanning backend](https://github.com/e-m-b-a/emba)**
