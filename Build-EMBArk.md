@@ -1,12 +1,3 @@
-
-### Notes to take care
-**MAC or Windows:** If you are using docker desktop on a Mac or windows machine. Remove line `network_mode: host` from docker-compose.yml
-
-**Windows:** If you are using docker desktop windows machine. The database host inside env would be `host.docker.internal`
-
-**Version of docker-compose:** Currently our compose file is compatible with docker-compose version `1.25.x`and `1.27.x`. `1.28.x` and `1.29.x` are already available and by default you will end up with latest version unless you specify explicitly while installing. Please install version`1.27.x` until we can test more current versions.
-
-
 ### Initial Setup
 1. Clone embark github repository i.e `git clone git@github.com:e-m-b-a/embark.git`
 2. Change directory to root of the repository i.e `embark`
@@ -88,3 +79,11 @@ If you want to run something from inside the container like a shell script to an
 1. Paste that firmware inside directory `embark`
 2. Start into a shell into your container with `docker exec -it embark_emba_1 bash`
 3. Run your commands.
+
+
+### Notes to take care
+**MAC or Windows:** If you are using docker desktop on a Mac or windows machine. Remove line `network_mode: host` from docker-compose.yml
+
+**Windows:** If you are using docker desktop windows machine. The database host inside env would be `host.docker.internal`
+
+**Version of docker-compose:** Currently our compose file is compatible with docker-compose version `1.25.x`and `1.27.x`. `1.28.x` and `1.29.x` are already available and by default you will end up with latest version unless you specify explicitly while installing. Please install version`1.27.x` until we can test more current versions.
