@@ -61,7 +61,8 @@ REDIS_PORT=6379
 
 ### Testing Django setup
 
-Test if django application (uWSGI workers) came up  
+Test if django application (uWSGI workers) came up with the following command:
+
 `curl -XGET 'http://0.0.0.0:8000'`  
 You should get a response like this:
 ```<!-- Base Template for home page-->
@@ -76,15 +77,14 @@ You should get a response like this:
 ```
 
 ### Updating code
-Whenever you change any code in `embark`(django project). You will have to make it live. Since all our code is mounted through compose.
-Developers just need to run the following command -  
+
+Whenever you change something in the `embark` directory (django project), you will have to make it live. Since all our code is mounted through compose developers just need to run the following command -  
 `docker-compose restart emba` \
 If you change code in the templates or static, just make sure your browser reloads the files e.g. just open in private browser window.
 
-
 ### Exec inside the containers
 
-If you want to run something from inside the container like a shell script to analyze some firmware
+If you want to run something from inside the container like a shell script to analyze a firmware
 1. Paste that firmware inside directory `embark`
-2. Exec(Enter) into your container with `docker exec -it embark_emba_1 bash`
-3. Run your script.
+2. Start into a shell into your container with `docker exec -it embark_emba_1 bash`
+3. Run your commands.
