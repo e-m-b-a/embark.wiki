@@ -17,15 +17,15 @@
 ### Updating environment configuration
 Refer to `template.env`, you will see the following env variables
 ```                                                                                                                                                                        1,1           All
-1. DATABASE_NAME: Name of the sql database
-2. DATABASE_USER: User of the database
-3. DATABASE_PASSWORD: For for logging in to the database
-4. DATABASE_HOST: host of the database
-5. DATABASE_PORT: port
-6. MYSQL_ROOT_PASSWORD: Root password. Always equal to DATABASE_PASSWORD for our dev setups
-7. MYSQL_DATABASE: Database that gets created on MySql Container startup. Same as DATABASE_NAME
-8. REDIS_HOST: Host of Redis DB
-9. REDIS_PORT: Port of Redis DB
+DATABASE_NAME: Name of the sql database
+DATABASE_USER: User of the database
+DATABASE_PASSWORD: For for logging in to the database
+DATABASE_HOST: host of the database
+DATABASE_PORT: port
+MYSQL_ROOT_PASSWORD: Root password. Always equal to DATABASE_PASSWORD for our dev setups
+MYSQL_DATABASE: Database that gets created on MySql Container startup. Same as DATABASE_NAME
+REDIS_HOST: Host of Redis DB
+REDIS_PORT: Port of Redis DB
 ``` 
 
 We are not maintaining a central copy for now. Till then please main your own copy wherever you setup your dev environment.
