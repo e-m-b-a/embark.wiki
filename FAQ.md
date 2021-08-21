@@ -25,3 +25,9 @@ A: Open an [issue](https://github.com/e-m-b-a/embark/issues) and provide enough 
 ### Q: I have further questions, where can I ask them?
 
 A: Open an [issue](https://github.com/e-m-b-a/embark/issues) and add the label `question` to it.
+
+***
+
+### Q: What is this AMOS project you are talking about?
+
+A: Take a look at the [AMOS](https://oss.cs.fau.de/teaching/the-amos-project/) web site.
