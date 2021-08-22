@@ -19,14 +19,14 @@ REDIS_HOST: Host of Redis DB
 REDIS_PORT: Port of Redis DB
 ``` 
 
-We are not maintaining a central copy for now. Till then please main your own copy wherever you setup your dev environment.
+We are not maintaining a central copy for now. Till then please maintain your own copy wherever you setup your dev environment.
 
 ### Building and running containers
 
 1. Build your image  
 `docker-compose build`
    
-2. Before bringing your containers up rename `template.env -> .env` and edit `.env` file should to look like:
+2. Before bringing your containers up rename `template.env -> .env` and edit `.env` file:
 ```
 DATABASE_NAME=<Name you are going to give your db>
 DATABASE_USER=root
@@ -42,13 +42,13 @@ REDIS_PORT=6379
 
 `docker-compose up -d`
 
-4. Restart your emba container. This step is important to create the needed database environment!
+4. Restart your EMBArk container. This step is important to create the needed database environment!
 
-`docker-compose restart emba`
+`docker-compose restart embark`
 
-6. How to exec into your emba-django container
+6. How to exec into your EMBArk container
 
-`docker exec -it embark_emba_1 bash`
+`docker exec -it embark_embark_1 bash`
 
 ### Testing Django setup
 
@@ -70,14 +70,14 @@ You should get a response like this:
 ### Updating code
 
 Whenever you change something in the `embark` directory (django project), you will have to make it live. Since all our code is mounted through compose developers just need to run the following command -  
-`docker-compose restart emba` \
+`docker-compose restart embark` \
 If you change code in the templates or static, just make sure your browser reloads the files e.g. just open in private browser window.
 
 ### Exec inside the containers
 
 If you want to run something from inside the container like a shell script to analyze a firmware
 1. Paste that firmware inside directory `embark`
-2. Start into a shell into your container with `docker exec -it embark_emba_1 bash`
+2. Start into a shell into your container with `docker exec -it embark_embark_1 bash`
 3. Run your commands.
 
 
