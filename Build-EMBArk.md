@@ -23,7 +23,8 @@ We are not maintaining a central copy for now. Till then please maintain your ow
 
 ### Building and running containers
 
-1. Build your image  
+1. Build your image
+
 `docker-compose build`
    
 2. Before bringing your containers up rename `template.env -> .env` and edit `.env` file:
