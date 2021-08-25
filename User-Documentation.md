@@ -7,7 +7,7 @@ Before accessing EMBArk you need to register yourself with username and password
 
 Afterwards you are able to use your credentials to login on the start page.
 
-<a href="https://ibb.co/93w1250"><img src="https://i.ibb.co/x8mBGTb/Screenshot-2021-07-13-at-17-45-05-Screenshot.png" alt="Screenshot-2021-07-13-at-17-45-05-Screenshot" border="0"></a>
+[[images/welcome_to_embark.png]]
 
 ### Navigation
 The navigation is done via the left sidebar, featuring logout at the bottom.
