@@ -313,9 +313,18 @@ logger.info("my very own log message")
 For further reading see [how to logging](https://docs.python.org/3/howto/logging.html).
 
 ### codestyle
-Every contributor is obliged to the PEP8 coding style on python code.
-To check your conformity with pep8 locally: `pycodestyle . `  
+Every contributor is obliged to the following coding style rules on EMBArk code:
+* **shellcheck:**
+Shell scripts should pass a shellcheck test with NO findings.
+* **pycodestyle:**
+To check your python conformity with pep8 locally: `pycodestyle . `  
 To get further information about the violation run: `pycodestyle --show-source . `  
 For further setting see [pycodestyle documentation](https://pycodestyle.pycqa.org/en/latest/intro.html)
+* **pylint:**
+Additionally we check fresh code with pylint. The code should pass pylint without warnings.\
+`pylint --max-line-length=240 --load-plugins pylint_django script.py`
+* **CodeQL:**
+Finally your code needs to pass githubs [CodeQL](https://docs.github.com/en/code-security/code-scanning/automatically-scanning-your-code-for-vulnerabilities-and-errors/about-code-scanning-with-codeql) scanning.
 
+All of the checks are done automatically on fresh pull requests. For testing offline you can use the check_project.sh script in EMBArk root directory.
 
