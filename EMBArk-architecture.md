@@ -1,1 +1,1 @@
-todo
+[[images/architecture.png]]
