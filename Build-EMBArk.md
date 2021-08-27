@@ -86,4 +86,4 @@ If you want to run something from inside the container like a shell script to an
 
 **Windows:** If you are using docker desktop windows machine. The database host inside env would be `host.docker.internal`
 
-**Version of docker-compose:** Currently our compose file is compatible with docker-compose version `1.25.x`and `1.27.x`. `1.28.x` and `1.29.x` are already available and by default you will end up with latest version unless you specify explicitly while installing. Please install version`1.27.x` until we can test more current versions.
+~**Version of docker-compose:** Currently our compose file is compatible with docker-compose version `1.25.x`and `1.27.x`. `1.28.x` and `1.29.x` are already available and by default you will end up with latest version unless you specify explicitly while installing. Please install version`1.27.x` until we can test more current versions.~
