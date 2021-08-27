@@ -17,9 +17,12 @@ MYSQL_ROOT_PASSWORD: Root password. Always equal to DATABASE_PASSWORD for our de
 MYSQL_DATABASE: Database that gets created on MySql Container startup. Same as DATABASE_NAME
 REDIS_HOST: Host of Redis DB
 REDIS_PORT: Port of Redis DB
+SECRET_KEY: DJANGO SECRET_KEY
 ``` 
 
-We are not maintaining a central copy for now. Till then please maintain your own copy wherever you setup your dev environment.
+We are not maintaining a central copy for now. Till then please maintain your own copy wherever you setup your dev environment. \
+To generate the django secret key you can use the following python command:\
+`python3 -c 'from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())'`
 
 ### Building and running containers
 
@@ -37,7 +40,8 @@ DATABASE_PORT=3306
 MYSQL_ROOT_PASSWORD=<This should be set>
 MYSQL_DATABASE=<Same as DATABASE_NAME> 
 REDIS_HOST=0.0.0.0(or host.docker.internal for windows)
-REDIS_PORT=6379
+REDIS_PORT=7777
+SECRET_KEY=<paste your key here>
 ```
 3. Bring your containers up
 
