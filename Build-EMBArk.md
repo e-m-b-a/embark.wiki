@@ -1,7 +1,7 @@
 ### Initial Setup
-1. Clone embark github repository i.e `git clone git@github.com:e-m-b-a/embark.git`
+1. Clone *EMBArk* github repository i.e `git clone git@github.com:e-m-b-a/embark.git`
 2. Change directory to root of the repository i.e `embark`
-3. Clone original `emba` repository (`git clone https://github.com/e-m-b-a/emba.git`)
+3. Clone original *EMBA* repository (`git clone https://github.com/e-m-b-a/emba.git`)
 4. Run `cd emba && sudo ./installer.sh -F` to force install all the dependencies on your host. This enables functionalities like CVE Search.  
 5. Setup docker environment (see below)
 
@@ -47,11 +47,11 @@ SECRET_KEY=<paste your key here>
 
 `docker-compose up -d`
 
-4. Restart your EMBArk container. This step is important to create the needed database environment!
+4. Restart your *EMBArk* container. This step is important to create the needed database environment!
 
 `docker-compose restart embark`
 
-6. How to exec into your EMBArk container
+6. How to exec into your *EMBArk* container
 
 `docker exec -it embark_embark_1 bash`
 
