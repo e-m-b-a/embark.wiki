@@ -1,6 +1,6 @@
-### Q: Is EMBArk more powerful compared to EMBA?
+### Q: Is *EMBArk* more powerful compared to *EMBA*?
 
-A: EMBArk and emba are a team. EMBA is the backend (doing the firmware testing) and EMBArk is the intelligent and beautiful enterprise frontend.
+A: *EMBArk* and *EMBA* are a team. EMBA is the backend (doing the firmware testing) and *EMBArk* is the intelligent and beautiful enterprise frontend.
 
 ***
 
@@ -16,9 +16,9 @@ A: Great. Fix it and open a pull request or open an issue [here](https://github.
 
 ***
 
-### Q: I found a bug but have no idea if it is in EMBArk or in emba. What should I do?
+### Q: I found a bug but have no idea if it is in *EMBArk* or in *emba*. What should I do?
 
-A: Open an [issue](https://github.com/e-m-b-a/embark/issues) and provide enough details for verification. If it is an EMBA related issue we will move it for you.
+A: Open an [issue](https://github.com/e-m-b-a/embark/issues) and provide enough details for verification. If it is an *EMBA* related issue we will move it for you.
 
 ***
 
