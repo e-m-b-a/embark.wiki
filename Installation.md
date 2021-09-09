@@ -10,12 +10,12 @@ EMBArk is using EMBA with a lot of other tools in the background. The needed sys
 
 ## Automatic installation on Kali Linux*
 
-To install all necessary applications on the host for EMBArk, you only have to run the install script with root permissions. A first overview of the options is available the installer is started without options:
+To install all necessary applications on the host for *EMBArk*, you only have to run the install script with root permissions. A first overview of the options is available the installer is started without options:
 
 `cd embark && ./installer.sh`
 
 [[images/install-01.png]]
 
-You can use the -F switch with the installer to run a typical installation with all needed dependencies. We recommend using this for the initial installation. If you are running into issues with your installation you can try the -r switch. This reinstalls all the EMBArk dependencies, EMBA and the complete docker environment.
+You can use the `-F` switch with the installer to run a typical installation with all needed dependencies. We recommend using this for the initial installation. If you are running into issues with your installation you can try the -r switch. This reinstalls all the *EMBArk* dependencies, EMBA and the complete docker environment.
 
-\* If you would like to test EMBArk on a different system, please check the manual installation [instructions](https://github.com/e-m-b-a/embark/wiki/Build-embark).
+\* If you would like to test *EMBArk* on a different system, please check the manual installation [instructions](https://github.com/e-m-b-a/embark/wiki/Build-embark).
