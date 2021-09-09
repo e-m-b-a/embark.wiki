@@ -3,7 +3,7 @@
 ### Authentication
 Before accessing *EMBArk* you need to register yourself with username and password: \
 
-`curl -XPOST 'http://0.0.0.0:80/signup' -d '{"email": "test@gmail.com", "password": "test", "confirm_password": "test"}'` \
+`curl -XPOST 'http://0.0.0.0:80/signup' -d '{"email": "test@gmail.com", "password": "test", "confirm_password": "test"}'`
 
 Afterwards you are able to use your credentials to login on the start page.
 
