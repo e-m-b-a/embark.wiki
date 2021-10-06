@@ -1,6 +1,6 @@
 ## Welcome to the *EMBArk* wiki!
 <p align="center">
- <img src="https://raw.githubusercontent.com/e-m-b-a/embark/main/documentation/embark.svg">
+ <img src="https://github.com/e-m-b-a/embark/raw/main/embark/static/content/images/header.png">
 </p>
 
 To find out more about the individual functions of *EMBArk*, installation instructions or user instructions, use the wiki menu on this page. If you still have questions, then open an [issue](https://github.com/e-m-b-a/embark/issues) with the label `Question`.
