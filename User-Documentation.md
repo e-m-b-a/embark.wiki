@@ -69,4 +69,5 @@ The individual Report lists relevant details about the tested firmware, as well 
 ### *EMBA* HTML Report
 *EMBA* generates a html report with all testing details. This report can either be downloaded or inspected in the browser from the Report Dashboard.
 
-![web report usage](https://raw.githubusercontent.com/e-m-b-a/emba/master/documentation/report_usage.jpg)
+![web report usage](https://github.com/e-m-b-a/emba/wiki/images/report_usage.jpg)
+
