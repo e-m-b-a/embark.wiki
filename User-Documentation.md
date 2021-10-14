@@ -1,9 +1,9 @@
 # User Documentation
 
 ### Authentication
-Before accessing EMBArk you need to register yourself with username and password: \
+Before accessing *EMBArk* you need to register yourself with username and password: \
 
-`curl -XPOST 'http://0.0.0.0:80/signup' -d '{"email": "test@gmail.com", "password": "test", "confirm_password": "test"}'` \
+`curl -XPOST 'http://0.0.0.0:80/signup' -d '{"email": "test@gmail.com", "password": "test", "confirm_password": "test"}'`
 
 Afterwards you are able to use your credentials to login on the start page.
 
@@ -43,7 +43,7 @@ Starting and adapting the analysis on the right side.
 
 ### Service Dashboard
 The analyze step is completely detached from other User interactions. \
-Nevertheless users can observe the current status of each EMBA firmware scan:
+Nevertheless users can observe the current status of each *EMBA* firmware scan:
 * Current **progress**
 * Executing **stage**
 * Current **module** being processed
@@ -60,13 +60,14 @@ Actions on completed firmware analysis:
 
 [[images/report_overview.png]]
 
-### EMBArk Individual Report
+### *EMBArk* Individual Report
 The individual Report lists relevant details about the tested firmware, as well as some charts for visualization.
 
 [[images/detail_report_01.png]]
 [[images/detail_report_02.png]]
 
-### EMBA HTML Report
-EMBA generates a html report with all testing details. This report can either be downloaded or inspected in the browser from the Report Dashboard.
+### *EMBA* HTML Report
+*EMBA* generates a html report with all testing details. This report can either be downloaded or inspected in the browser from the Report Dashboard.
 
-![web report usage](https://raw.githubusercontent.com/e-m-b-a/emba/master/documentation/report_usage.jpg)
+![web report usage](https://github.com/e-m-b-a/emba/wiki/images/report_usage.jpg)
+

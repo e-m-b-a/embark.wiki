@@ -1,7 +1,7 @@
 ### Initial Setup
-1. Clone embark github repository i.e `git clone git@github.com:e-m-b-a/embark.git`
+1. Clone *EMBArk* github repository i.e `git clone git@github.com:e-m-b-a/embark.git`
 2. Change directory to root of the repository i.e `embark`
-3. Clone original `emba` repository (`git clone https://github.com/e-m-b-a/emba.git`)
+3. Clone original *EMBA* repository (`git clone https://github.com/e-m-b-a/emba.git`)
 4. Run `cd emba && sudo ./installer.sh -F` to force install all the dependencies on your host. This enables functionalities like CVE Search.  
 5. Setup docker environment (see below)
 
@@ -17,9 +17,12 @@ MYSQL_ROOT_PASSWORD: Root password. Always equal to DATABASE_PASSWORD for our de
 MYSQL_DATABASE: Database that gets created on MySql Container startup. Same as DATABASE_NAME
 REDIS_HOST: Host of Redis DB
 REDIS_PORT: Port of Redis DB
+SECRET_KEY: DJANGO SECRET_KEY
 ``` 
 
-We are not maintaining a central copy for now. Till then please maintain your own copy wherever you setup your dev environment.
+We are not maintaining a central copy for now. Till then please maintain your own copy wherever you setup your dev environment. \
+To generate the django secret key you can use the following python command:\
+`python3 -c 'from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())'`
 
 ### Building and running containers
 
@@ -37,17 +40,18 @@ DATABASE_PORT=3306
 MYSQL_ROOT_PASSWORD=<This should be set>
 MYSQL_DATABASE=<Same as DATABASE_NAME> 
 REDIS_HOST=0.0.0.0(or host.docker.internal for windows)
-REDIS_PORT=6379
+REDIS_PORT=7777
+SECRET_KEY=<paste your key here>
 ```
 3. Bring your containers up
 
 `docker-compose up -d`
 
-4. Restart your EMBArk container. This step is important to create the needed database environment!
+4. Restart your *EMBArk* container. This step is important to create the needed database environment!
 
 `docker-compose restart embark`
 
-6. How to exec into your EMBArk container
+6. How to exec into your *EMBArk* container
 
 `docker exec -it embark_embark_1 bash`
 
