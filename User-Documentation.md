@@ -1,7 +1,7 @@
 # User Documentation
 
 ### Authentication
-Before accessing *EMBArk* you need to register yourself with username and password: \
+Before accessing *EMBArk* you need to register yourself with username and password:
 
 `curl -XPOST 'http://0.0.0.0:80/signup' -d '{"email": "test@gmail.com", "password": "test", "confirm_password": "test"}'`
 
