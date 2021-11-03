@@ -1,13 +1,17 @@
 - **[Home](https://github.com/e-m-b-a/embark/wiki)**
-- **[Feature overview](https://github.com/e-m-b-a/embark/wiki/Feature-overview)**
-  - **[Architecture](https://github.com/e-m-b-a/embark/wiki/EMBArk-architecture)**
-  - **[OS-Support](https://github.com/e-m-b-a/embark/wiki/OS-Support)**
-  - **[Web interface](https://github.com/e-m-b-a/embark/wiki/Web-interface)**
-- **[Installation](https://github.com/e-m-b-a/embark/wiki/Installation)**
-  - **[Prerequisites](https://github.com/e-m-b-a/embark/wiki/Installation#prerequisites)**
-  - **[Automatic installation](https://github.com/e-m-b-a/embark/wiki/Installation#classic-installation)**
-  - **[Manual installation](https://github.com/e-m-b-a/embark/wiki/Build-embark)**
-- **[Usage](https://github.com/e-m-b-a/embark/wiki/User-Documentation)**
-- **[Development](https://github.com/e-m-b-a/embark/wiki/EMBArk-internals)**
-- **[FAQ](https://github.com/e-m-b-a/embark/wiki/FAQ)**
+- **[Feature overview](./Feature-overview)**
+  - **[Architecture](./EMBArk-architecture)**
+  - **[OS-Support](./OS-Support)**
+  - **[Web interface](./Web-interface)**
+- **[Installation](./Installation)**
+  - **[Prerequisites](./Installation#prerequisites)**
+  - **[Automatic installation](./Installation#classic-installation)**
+  - **[Manual installation](./Build-embark)**
+- **[Usage](./User-Documentation)**
+- **[Development](./Development/Development)**
+  - **[Overview](Development/Overview.)**
+  - **[Dev-mode](Development/Dev-mode)**
+  - **[Tec-Doc](Development/Technical_Documentation-(old))**
+  - **[Internals](Development/EMBArk-internals)**
+- **[FAQ](./FAQ)**
 - **[EMBA firmware scanning backend](https://github.com/e-m-b-a/emba)**

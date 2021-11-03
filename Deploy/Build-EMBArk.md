@@ -1,4 +1,5 @@
-### Initial Setup
+## Initial Setup
+----------------
 1. Clone *EMBArk* github repository i.e `git clone git@github.com:e-m-b-a/embark.git`
 2. Change directory to root of the repository i.e `embark`
 3. Clone original *EMBA* repository (`git clone https://github.com/e-m-b-a/emba.git`)
@@ -13,14 +14,15 @@ DATABASE_USER: User of the database
 DATABASE_PASSWORD: For for logging in to the database
 DATABASE_HOST: host of the database
 DATABASE_PORT: port
-MYSQL_ROOT_PASSWORD: Root password. Always equal to DATABASE_PASSWORD for our dev setups
+MYSQL_PASSWORD: Always equal to DATABASE_PASSWORD for our dev setups
 MYSQL_DATABASE: Database that gets created on MySql Container startup. Same as DATABASE_NAME
 REDIS_HOST: Host of Redis DB
 REDIS_PORT: Port of Redis DB
 SECRET_KEY: DJANGO SECRET_KEY
 ``` 
 
-We are not maintaining a central copy for now. Till then please maintain your own copy wherever you setup your dev environment. \
+These Environment-Variables are generated dynamically during install\
+but can be set manually by defining your own `.env`file BEFORE installation.\
 To generate the django secret key you can use the following python command:\
 `python3 -c 'from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())'`
 
@@ -72,12 +74,6 @@ You should get a response like this:
 </body>
 ```
 
-### Updating code
-
-Whenever you change something in the `embark` directory (the django project), you will have to make it live. Since all our code is mounted through compose, developers just need to run the following command: \
-`docker-compose restart embark` \
-If you change code in the templates or static area, just make sure your browser reloads the files e.g. just open in private browser window.
-
 ### Exec inside the containers
 
 If you want to run something from inside the container like a shell script to analyze a firmware
@@ -89,5 +85,3 @@ If you want to run something from inside the container like a shell script to an
 **MAC or Windows:** If you are using docker desktop on a Mac or windows machine. Remove line `network_mode: host` from docker-compose.yml
 
 **Windows:** If you are using docker desktop windows machine. The database host inside env would be `host.docker.internal`
-
-~**Version of docker-compose:** Currently our compose file is compatible with docker-compose version `1.25.x`and `1.27.x`. `1.28.x` and `1.29.x` are already available and by default you will end up with latest version unless you specify explicitly while installing. Please install version`1.27.x` until we can test more current versions.~
