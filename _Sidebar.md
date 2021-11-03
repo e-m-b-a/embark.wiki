@@ -14,5 +14,5 @@
   - **[Tec-Doc](DEV_Technical_Documentation-(old))**
   - **[Internals](DEV_EMBArk-internals)**
 - **[FAQ](./FAQ)**
-- **[Kickoff](kickoff)**
+- **[AMOS project archive](AMOS-project-archive)**
 - **[EMBA firmware scanning backend](https://github.com/e-m-b-a/emba)**
