@@ -1,5 +1,6 @@
 - **[Home](https://github.com/e-m-b-a/embark/wiki)**
 - **[Feature overview](./Feature-overview)**
+<<<<<<< HEAD
   - **[Architecture](./EMBArk-architecture)**
   - **[OS-Support](./OS-Support)**
   - **[Web interface](./Web-interface)**
@@ -9,9 +10,9 @@
   - **[Manual installation](./Build-embark)**
 - **[Usage](./User-Documentation)**
 - **[Development](./Development/Development)**
-  - **[Overview](Development/Overview.)**
-  - **[Dev-mode](Development/Dev-mode)**
-  - **[Tec-Doc](Development/Technical_Documentation-(old))**
-  - **[Internals](Development/EMBArk-internals)**
+  - **[Overview](./Development/Overview.)**
+  - **[Dev-mode](./Development/Dev-mode)**
+  - **[Tec-Doc](./Development/Technical_Documentation-(old))**
+  - **[Internals](./Development/EMBArk-internals)**
 - **[FAQ](./FAQ)**
 - **[EMBA firmware scanning backend](https://github.com/e-m-b-a/emba)**
