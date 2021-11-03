@@ -10,8 +10,9 @@
 - **[Usage](./User-Documentation)**
 - **[Development](./Development/Development)**
   - **[Overview](./Development/Overview)**
-  - **[Dev-mode](./Development/Dev-mode.md)**
+  - **[Dev-mode](./Development/Dev-mode)**
   - **[Tec-Doc](./Development/Technical_Documentation-(old))**
   - **[Internals](./Development/EMBArk-internals)**
 - **[FAQ](./FAQ)**
+- **[Kickoff](kickoff)
 - **[EMBA firmware scanning backend](https://github.com/e-m-b-a/emba)**
