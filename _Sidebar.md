@@ -10,7 +10,7 @@
 - **[Usage](./User-Documentation)**
 - **[Development](./Development/Development)**
   - **[Overview](./Development/Overview)**
-  - **[Dev-mode](./Development/Dev-mode)**
+  - **[Dev-mode](./Development/Dev-mode.md)**
   - **[Tec-Doc](./Development/Technical_Documentation-(old))**
   - **[Internals](./Development/EMBArk-internals)**
 - **[FAQ](./FAQ)**
