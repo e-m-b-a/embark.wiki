@@ -1,6 +1,5 @@
 - **[Home](https://github.com/e-m-b-a/embark/wiki)**
 - **[Feature overview](./Feature-overview)**
-<<<<<<< HEAD
   - **[Architecture](./EMBArk-architecture)**
   - **[OS-Support](./OS-Support)**
   - **[Web interface](./Web-interface)**
@@ -10,7 +9,7 @@
   - **[Manual installation](./Build-embark)**
 - **[Usage](./User-Documentation)**
 - **[Development](./Development/Development)**
-  - **[Overview](./Development/Overview.)**
+  - **[Overview](./Development/Overview)**
   - **[Dev-mode](./Development/Dev-mode)**
   - **[Tec-Doc](./Development/Technical_Documentation-(old))**
   - **[Internals](./Development/EMBArk-internals)**
