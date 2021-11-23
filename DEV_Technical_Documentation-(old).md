@@ -22,7 +22,7 @@ Unittest labeled as `test_archiver`.
 
 ### BoundedExecutor
 The BoundedExecutor is basically an extended wrapper around pythons `ThreadPoolExecutor` to support a selectable finite upper bound for running processes.\
-Internally it uses additional `BoundedSemaphore` to track the current load, on `submit()` the semaphore ius decremented on finished process incremented.\
+Internally it uses additional `BoundedSemaphore` to track the current load, on `submit()` the semaphore decrements on call.\
 On `submit_firmware`, the Archiver is utilized to unpack the selected firmware to an new directory and also starting the `emba.sh` process with the blocking `subprocess.call`.\
 Unittest labeled as `test_boundedExecutor`.
 
