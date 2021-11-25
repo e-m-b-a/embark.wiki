@@ -1,10 +1,10 @@
-
+TODO
 [TOC]
 
 ## Embark:
 ---------
 
-This is the Docker-Container name and webserver that was build with Django
+This is the name of the webserver that was build with Django
 
 ### Django:
 
@@ -23,7 +23,7 @@ Embark is build and hosted from Host while everything else is running in its own
 -------
 
 Emba provides the main functionalities for the Firmware-analysing process.
-It`s run [TODO] in a docker-container or directly inside the Embark-container.
+It`s run in a docker-container.
 
 [Emba-Wiki](https://github.com/e-m-b-a/emba/wiki)
 
