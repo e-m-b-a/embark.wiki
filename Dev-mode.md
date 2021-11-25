@@ -22,7 +22,7 @@
 
 3. Start the Server:
 
-   ​	`$ ./dev-tools/dev-start.sh`
+   ​	`$ ./dev-tools/start-debug-server.sh`
 
 ## Network-Architecture
 
