@@ -3,16 +3,16 @@
   - **[Architecture](EMBArk-architecture)**
   - **[OS-Support](OS-Support)**
   - **[Web interface](Web-interface)**
-- **[Installation](DEPLOY_Installation)**
-  - **[Prerequisites](DEPLOY_Installation#prerequisites)**
-  - **[Automatic installation](DEPLOY_Installation#classic-installation)**
-  - **[Manual installation](DEPLOY_Build-embark)**
+- **[Installation](Installation)**
+  - **[Prerequisites](Installation#prerequisites)**
+  - **[Automatic installation](Installation#classic-installation)**
+  - **[Manual installation](Build-embark)**
 - **[Usage](User-Documentation)**
-- **[Development](DEV_Development)**
-  - **[Overview](DEV_Overview)**
-  - **[Dev-mode](DEV_Dev-mode)**
-  - **[Tec-Doc](DEV_Technical_Documentation-(old))**
-  - **[Internals](DEV_EMBArk-internals)**
+- **[Development](Development)**
+  - **[Overview](Overview)**
+  - **[Dev-mode](Dev-mode)**
+  - **[Tec-Doc](Technical_Documentation-(old))**
+  - **[Internals](EMBArk-internals)**
 - **[FAQ](./FAQ)**
 - **[AMOS project archive](AMOS-project-archive)**
 - **[EMBA firmware scanning backend](https://github.com/e-m-b-a/emba)**
