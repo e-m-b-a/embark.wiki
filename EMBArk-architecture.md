@@ -1,7 +1,7 @@
 ## Dev-mode
 -----------
-[TODO]
+TODO
 
 ## Deploy
 ----------
-![images/architecture.png](static/images/architecture.png)
+UML TODO

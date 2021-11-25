@@ -16,12 +16,12 @@ To install all necessary applications on the host for *EMBArk*, you only have to
 ---
 ![install](static/images/install-01.png)
 ---
-You can use the `-F` switch with the installer to run a typical installation with all needed dependencies. We recommend using this for the initial installation. If you are running into issues with your installation you can try the -r switch. This reinstalls all the *EMBArk* dependencies, EMBA and the complete docker environment.
+You can use the `-F` switch with the installer to run a typical installation with all needed dependencies. We DO NOT recommend using this for the initial installation. If you are running into issues with your installation you can try the -r switch. This reinstalls all the *EMBArk* dependencies, EMBA and the complete docker environment.
 
 \* If you would like to test *EMBArk* on a different system, please check the manual installation [instructions](https://github.com/e-m-b-a/embark/wiki/Build-embark).
 
 ## Developer Installation
 
-You may also use `-d` to install Embark for easy use as a Developer. \
-This installs only dependencies and lets you run the Django Embark Web-server directly on your host machine. \
+You may use `-d` to install Embark for easy use as a Developer. \
+This installs dependencies only and lets you run the Django Embark Web-server directly on your host machine while isolating EMBA properly from your host. \
 To learn [more](./Development/Overview)
