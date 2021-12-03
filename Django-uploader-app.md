@@ -1,6 +1,10 @@
+## in-Short:
+This App provides the main-functionality. As in EMBA. Firmware is defined as a Datatype(Class), Uploaded, Stored, Analized by EMBA(Boundedexecuter.py) and the Results send to the backend.
+
 ### Boundedexecuter.py:
 
 defines a class for pooling and execution of the command required to execute ./emba.sh and get results back
+Uses Shell-call in subprocess(root)
 
 ### archiver.py
 
@@ -15,8 +19,8 @@ outputs emba-command flags that are used by boundedexecutor
 
 the upload-forms for uploading the firmware and commiting it for emba-scanning
 
-### test_....py
-
+### Unit-tests:
+TODO
 unit tests for said classes and functionalities
 
 

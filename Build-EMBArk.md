@@ -1,10 +1,9 @@
 ## Initial Setup
 ----------------
+
 1. Clone *EMBArk* github repository i.e `git clone git@github.com:e-m-b-a/embark.git`
 2. Change directory to root of the repository i.e `embark`
-3. Clone original *EMBA* repository (`git clone https://github.com/e-m-b-a/emba.git`)
-4. Run `cd emba && sudo ./installer.sh -F` to force install all the dependencies on your host. This enables functionalities like CVE Search.  
-5. Setup docker environment (see below)
+3. Use `$ sudo ./installer.sh -d `for installing EMBArk
 
 ### Updating environment configuration
 Refer to `template.env`, you will see the following env variables
@@ -23,65 +22,14 @@ SECRET_KEY: DJANGO SECRET_KEY
 
 These Environment-Variables are generated dynamically during install\
 but can be set manually by defining your own `.env`file BEFORE installation.\
+**!! We DONT recommend doing this !!** \
 To generate the django secret key you can use the following python command:\
 `python3 -c 'from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())'`
 
-### Building and running containers
+### Building and running containers manualy
 
-1. Build your image
+1. Build containers
 
-`docker-compose build`
-   
-2. Before bringing your containers up rename `template.env -> .env` and edit `.env` file:
-```
-DATABASE_NAME=<Name you are going to give your db>
-DATABASE_USER=root
-DATABASE_PASSWORD=<value of MYSQL_ROOT_PASSWORD>
-DATABASE_HOST=0.0.0.0(or host.docker.internal for windows)
-DATABASE_PORT=3306
-MYSQL_ROOT_PASSWORD=<This should be set>
-MYSQL_DATABASE=<Same as DATABASE_NAME> 
-REDIS_HOST=0.0.0.0(or host.docker.internal for windows)
-REDIS_PORT=7777
-SECRET_KEY=<paste your key here>
-```
-3. Bring your containers up
+`docker-compose up --no-start`
 
-`docker-compose up -d`
-
-4. Restart your *EMBArk* container. This step is important to create the needed database environment!
-
-`docker-compose restart embark`
-
-6. How to exec into your *EMBArk* container
-
-`docker exec -it embark_embark_1 bash`
-
-### Testing Django setup
-
-Test if the django application (uWSGI workers) came up with the following command:
-
-`curl -XGET 'http://0.0.0.0:80'`  
-You should get a response like this:
-```<!-- Base Template for home page-->
-<!DOCTYPE html>
-<html>
-<head>
-    <title></title>
-</head>
-<body>
-    <h1>EMBArk home!</h1>
-</body>
-```
-
-### Exec inside the containers
-
-If you want to run something from inside the container like a shell script to analyze a firmware
-1. Paste that firmware inside directory `embark`
-2. Start into a shell into your container with `docker exec -it embark_embark_1 bash`
-3. Run your commands.
-
-### Notes to take care
-**MAC or Windows:** If you are using docker desktop on a Mac or windows machine. Remove line `network_mode: host` from docker-compose.yml
-
-**Windows:** If you are using docker desktop windows machine. The database host inside env would be `host.docker.internal`
+2. 
