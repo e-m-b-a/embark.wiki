@@ -25,7 +25,7 @@ is run as docker-container started by embark. \
 ### Firmware-location-Upload
 
 embark uploads firmwares to uploadedFirmwareImages/*
-With a not unique ID TODO
+With a not unique ID
 
 ### Emba-run
 

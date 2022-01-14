@@ -8,14 +8,14 @@
 4. I recommend a VM or in the very least a private network
 5. **!! AFTER changes always run ./dev-tools/check-project.sh !!**
 6. Currently we run the Django-Server on the host without docker, since thats the easiest way to fully support EMBA.
-BUT feel free to try the fully dockerized verison.(`$sudo ./installer.sh -F`)
+<!---(BUT feel free to try the fully dockerized verison.(`$sudo ./installer.sh -D`)-->
 
 
 ## How-to
 
 1. Install and Setup everything for Django to run:
 
-   ​	`$ sudo ./installer.sh -d`
+   ​	`$ sudo ./installer.sh -F`
 
 2. source pipenv:
 
@@ -24,8 +24,7 @@ BUT feel free to try the fully dockerized verison.(`$sudo ./installer.sh -F`)
 3. Start the Server:
 
    ​	`$./embark/manage.py runserver <port>` \
-   *(For full functionality use the `$ sudo ./embark/debug-server-start.sh`)*
+   *(For full functionality use the `$ sudo ./dev-tools/debug-server-start.sh`)*
 
 ## Network-Architecture
-
-[ TODO put UML like in here]
+<!--- TODO add UML-like --->
