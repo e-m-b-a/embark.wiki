@@ -13,6 +13,7 @@
   - **[Dev-mode](Dev-mode)**
   - **[Tec-Doc](Technical_Documentation-(old))**
   - **[Internals](EMBArk-internals)**
+  - **[Testing](Testing)**
 - **[FAQ](./FAQ)**
 - **[AMOS project archive](AMOS-project-archive)**
 - **[EMBA firmware scanning backend](https://github.com/e-m-b-a/emba)**
