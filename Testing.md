@@ -23,17 +23,17 @@
     * second analysis
     * main dashboard
     (* user-management)
-6. check the logs:
+6. check all `/emba_logs/` urls
+7. check the logs:
     * `/app/www/embark/embark.log`
     * `/app/www/httpd/error.log`
 
-
 ## Dev
 
-TODO we should define some django tests that work
+Here we should define some automatic tests (TODO) and check:
+1. user management
+2. admin-pages
+3. EMBA integration (boundedexecutor.py operation)
 
 ## Docker
-
-1. Make sure to run a up-to-date Kali-Linux (we recommend a VM)
-2. When installing check for installation errors
 TODO
