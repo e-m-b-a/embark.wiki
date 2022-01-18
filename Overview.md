@@ -11,9 +11,8 @@ Make a model for your data - build a template for how the data is being presente
 
 ### Development
 
-Embark is build and hosted from Host while everything else is running in its own separate container.
-This provides a minimalistic setup to change anything related to the django-server and the backend.
-[More info ](./Dev-mode)
+**EMBArk** is currently in a pre-release state.\
+[More info ](./Contributing) for Contributors.
 
 ## Emba
 

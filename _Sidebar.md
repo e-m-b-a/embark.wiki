@@ -8,9 +8,10 @@
   - **[Automatic installation](Installation#classic-installation)**
   - **[Manual installation](Build-embark)**
 - **[Usage](User-Documentation)**
-- **[Development](Development)**
+- **[Development](Overview)**
   - **[Overview](Overview)**
   - **[Dev-mode](Dev-mode)**
+  - **[Contributing](Contributing)**
   - **[Tec-Doc](Technical_Documentation-(old))**
   - **[Internals](EMBArk-internals)**
   - **[Testing](Testing)**
