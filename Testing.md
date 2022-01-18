@@ -1,7 +1,7 @@
 # Testing-Guide
 
-For every Pull-Request that warrants comprehensive tests of EMBArks functionality \
-*exempt may be bug_fixes or changes to files, that not contribute to the Servers function*
+For every Pull-Request that warrants comprehensive tests of EMBArks functionality. \
+*(exempt may be bug_fixes or changes to files, that not contribute to the Servers function)* \
 every reviewer/contributor is to follow the following checklist.\
 Since there are 3 setup-options, it is important to check fist which options are subject of the PR
 and follow the according list below. 
