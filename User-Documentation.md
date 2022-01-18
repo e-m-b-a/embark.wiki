@@ -1,11 +1,10 @@
 ### Authentication
-Before accessing *EMBArk* you need to register yourself with username and password:
 
-Option 1: \
-`curl -XPOST 'http://0.0.0.0:80/signup' -d '{"email": "test@gmail.com", "password": "test", "confirm_password": "test"}'`
+***First*** Before accessing *EMBArk* you need to register yourself with username and password:
+![signup](static/images/signup-01.png)
 
-Option 2: \
-![register](static/images/welcome_to_embark.png)
+***Second*** Now you may login and start your research
+![home](static/images/welcome_to_embark.png)
 
 ### Navigation
 The navigation is done via the left sidebar, featuring logout at the bottom.
