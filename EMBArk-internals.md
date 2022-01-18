@@ -1,13 +1,10 @@
 # Technical Documentation
 
- TODO table of contents
-
 ## Modules
 
 ### Django apps
 `embark` folder in the root repo houses the django application
 #### uploader
-------
 This app is responsible for uploading firmwares, running emba commands and saving results and metadata into SQL database
 ##### models.py
 `uploader` app has following models
@@ -117,7 +114,6 @@ The current forms are generated from above defined models. The forms additionall
 See https://docs.djangoproject.com/en/3.2/topics/forms/modelforms/ for further information.
 
 #### users
-------
 This app manages sign-in and sign-up functionalities.
 ##### models.py
 `users` app has following models
@@ -143,7 +139,6 @@ This app manages sign-in and sign-up functionalities.
         }
       ```
 #### embark
-------
 This is the settings folder for django application. However in this project it also contains additional files.
 ##### consumers.py
 ###### WSConsumer
