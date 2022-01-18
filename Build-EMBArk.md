@@ -3,33 +3,50 @@
 
 1. Clone *EMBArk* github repository i.e `git clone git@github.com:e-m-b-a/embark.git`
 2. Change directory to root of the repository i.e `embark`
-3. Use `$ sudo ./installer.sh -d `for installing EMBArk
-
-### Updating environment configuration
-Refer to `template.env`, you will see the following env variables
-```                                                                                                                                                                        1,1           All
-DATABASE_NAME: Name of the sql database
-DATABASE_USER: User of the database
-DATABASE_PASSWORD: For for logging in to the database
-DATABASE_HOST: host of the database
-DATABASE_PORT: port
-MYSQL_PASSWORD: Always equal to DATABASE_PASSWORD for our dev setups
-MYSQL_DATABASE: Database that gets created on MySql Container startup. Same as DATABASE_NAME
-REDIS_HOST: Host of Redis DB
-REDIS_PORT: Port of Redis DB
-SECRET_KEY: DJANGO SECRET_KEY
-``` 
-
-These Environment-Variables are generated dynamically during install\
-but can be set manually by defining your own `.env`file BEFORE installation.\
-**!! We DONT recommend doing this !!** \
-To generate the django secret key you can use the following python command:\
-`python3 -c 'from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())'`
-
-### Building and running containers manualy
-
-1. Build containers
-
-`docker-compose up --no-start`
-
-2. 
+3. apt-packages:\
+    - git\
+    - docker.io\
+    - docker-compose\
+    - python3
+    - python3-django\
+    - python3-pip\
+    - python3-dev\
+    - default-libmysqlclient-dev\
+    - build-essential\
+    - pipenv\
+    - npm\
+    - pycodestyle\
+    - python3-pylint-django
+        
+4. pip-packages:
+    - Django = ">=4.0.1"\
+    - channels \
+    - channels-redis \
+    - daphne **(Or other asgi-mod)**\
+    - mysqlclient \
+    - django-apscheduler \
+    - mod-wsgi-standalone **(Or other apache uwgi-mod)**\
+    - django-dotenv \
+    - Rx \
+    - inotify-simple \
+    - psutil \
+    - msgpack \
+    - django \
+    - pycodestyle \
+    - djlint \
+    - pylint-django
+5. define Runtime variables (rec in `.env` file):
+    - DATABASE_NAME\
+    - DATABASE_USER\
+    - DATABASE_PASSWORD\
+    - DATABASE_HOST\
+    - DATABASE_PORT\
+    - MYSQL_PASSWORD\
+    - MYSQL_USER\
+    - MYSQL_DATABASE\
+    - REDIS_HOST\
+    - REDIS_PORT\
+    - SECRET_KEY
+6. customize or create new config under `./embark/embark/settings/` and define as `DJANGO_SETTINGS_MODULE`
+7. start Redis and MySQL
+8. start uwsgi and asgi using `./embark/manage.py`
