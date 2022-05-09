@@ -1,8 +1,3 @@
-## Dev-mode
------------
-TODO!!
-Basically 2 DBs running inside Docker
-And djangos ASGI with minimal capability providing debugging and testing options
 
 ## Deploy
 ----------
@@ -14,3 +9,6 @@ UML TODO
 * apache wsgi
 * daphne asgi (for WS/WSS)
 
+## Docker
+----------
+still to come
