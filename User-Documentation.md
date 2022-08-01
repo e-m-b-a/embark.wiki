@@ -1,3 +1,14 @@
+## Starting the Server
+EMBArk is started by running
+
+`sudo ./run-server.sh `
+which will
+1. start the 2 backend-container
+2. setup the server environment
+3. start 2/4 web-interfaces
+4. enable a background service for docker-stuff
+
+## Click'n Scan 
 ### Authentication
 
 ***First*** Before accessing *EMBArk* you need to register yourself with username and password:
