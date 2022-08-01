@@ -21,9 +21,15 @@ To install all necessary applications on the host for *EMBArk*, you only have to
 You can use the `-d` switch with the installer to run a typical installation with all needed dependencies. We We recommend using this for the initial installation.\
 If you are running into issues with your installation you can try the `-r` switch. This reinstalls all the *EMBArk* dependencies, EMBA and the complete docker environment.
 
+
 **The `-D` option is currently NOT supported**
 
 If you would like to test *EMBArk* on a different system, please check the manual installation [instructions](https://github.com/e-m-b-a/embark/wiki/Build-embark).
+
+## Updating EMBA
+
+EMBA is integrated as a submodule into EMBArk and must be controlled separately. 
+`sudo git submodule update --remote --merge` to pull overwrite local changes and update to EMBA:main
 
 ## Developer Installation
 
