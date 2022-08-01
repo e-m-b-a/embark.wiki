@@ -6,6 +6,7 @@
 - **[Installation](Installation)**
   - **[Prerequisites](Installation#prerequisites)**
   - **[Automatic installation](Installation#classic-installation)**
+  - **[Updating-EMBA](Installation#Updating-EMBA)
   - **[Manual installation](Build-embark)**
 - **[Usage](User-Documentation)**
 - **[Development](Overview)**
