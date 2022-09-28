@@ -1,7 +1,7 @@
 - **[Home](https://github.com/e-m-b-a/embark/wiki)**
 - **[Feature overview](Feature-overview)**
   - **[Architecture](EMBArk-architecture)**
-  - **[OS-Support](OS-Support)**
+  - **[Tracking](Tracking)**
   - **[Web interface](Web-interface)**
 - **[Installation](Installation)**
   - **[Prerequisites](Installation#prerequisites)**
