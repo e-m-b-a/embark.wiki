@@ -5,7 +5,7 @@
   - **[Web interface](Web-interface)**
 - **[Installation](Installation)**
   - **[Prerequisites](Installation#prerequisites)**
-  - **[Automatic installation](Installation#classic-installation)**
+  - **[Automated installation](Installation#classic-installation)**
   - **[Updating_EMBA](Installation#Updating_EMBA)**
   - **[Manual installation](Build-embark)**
 - **[Usage](User-Documentation)**
