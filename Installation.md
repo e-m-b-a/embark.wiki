@@ -29,7 +29,7 @@ Using `-rd` you can reinstall EMBArk in default-mode.
 Works the same for all other installations. 
 
 
-### `-D` option is currently NOT supported
+### `-D` option is currently NOT supported and will be removed in the future
 
 
 ### `-F` Developer Installation
