@@ -9,6 +9,6 @@ UML TODO
 * apache wsgi
 * daphne asgi (for WS/WSS)
 
-## Docker
+## Developer
 ----------
-still to come
+TODO
