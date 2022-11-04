@@ -84,3 +84,9 @@ The individual Report lists relevant details about the tested firmware, as well 
 
 ![web report usage](https://github.com/e-m-b-a/emba/wiki/images/report_usage.jpg)
 
+### Importing
+! The zip may not contain a root-node/parent directory !
+1. Get zip: `zip -r log4fw.zip ./*`
+2. Upload to *EMBArk*
+
+
