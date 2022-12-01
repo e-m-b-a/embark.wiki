@@ -28,7 +28,8 @@ We use a lightweight redis docker image for caching
 
 ## MySQL
 
-Embark uses and depends on a MySQL-Database which is also run in a docker-container
+Embark uses and depends on a MySQL-Database which is also run in a docker-container.
+It can be exported/backed-up using a script
 
 ## Apache
 
@@ -36,4 +37,4 @@ As the WSGI application we use a standalone Apache-webserver
 
 ## Daphne
 
-As the ASGI application we use daphne for our Web-sockets
+As the ASGI application we use daphne for our Web-sockets.
