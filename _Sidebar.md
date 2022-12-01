@@ -13,7 +13,7 @@
   - **[Overview](Overview)**
   - **[Dev-mode](Dev-mode)**
   - **[Contributing](https://github.com/e-m-b-a/embark/blob/main/CONTRIBUTING.md)**
-  - **[Tec-Doc](Technical_Documentation-(old))**
+  - **[Tec-Doc(outdated!)](Technical_Documentation-(old))**
   - **[Internals](EMBArk-internals)**
   - **[Testing](Testing)**
 - **[FAQ](./FAQ)**
