@@ -15,21 +15,22 @@ the app-list is defined in the settings [embark/settings/deploy.py](https://gith
 #### 1 embark
 --------------------------
 ##### 1.1 consumers.py
-Extension of `WebsocketConsumer` class from `django-channels` to act as consumer of websockets.
-- This class is responsible for establishing a websocket connection with the frontend.
-- It also accesses redis database through `CHANNEL_LAYER` declared in `settings.py` in the same folder to send real time events to frontend.
-- These events are grouped by `id` of the `Firmware` model, `emba.sh` is running for.
+Extension of `AsyncWebsocketConsumer` class from `django-channels` to act as consumer of websockets.
+- This class is responsible for establishing a websocket connection with the user-client.
+- It also accesses redis database through `CHANNEL_LAYER` declared in `settings.py` in the same folder to send real time events to the user.
+- the channel-groups are based on the user-name
+- ! be aware that logreader also send updates to the client once a connection is established through this consumer class
 
 ##### 1.2 logreader.py
 - Our current server implementation creates a temporary empty log file and then waits in a blocking loop for new file changes on the emba.log via the inotify wrap.
 - Whenever the log file has changed, the difference between the emba.log file and the temporary log file is calculated via a python difflib script and passed to rxpy method for further processing.
 - After extracting the relevant information from the emba.log, a temporary message dictionary is updated and appended to a global dictionary which contains all messages for all running processes.
-- This message dictionary is pushed to the Redis Database to be consumed by `WSConsumer`.
+- This message dictionary is cached/committed to Database in the form of a JSONField and send via the channel-layer(WS, ASGI)
 - The inotify reader class uses a python wrapper for the linux system call inotify(7). In our implementation, it adds a watch on the emba.log and sends events whenever the file changed. In this way we can trigger the next steps for live reading the emba.log.
 - More details can be found in `embark/embark/logreader.py`
 
 ##### 1.3 routing.py
-Just like `urls.py` a file containing routes for web-sockets to corresponding extentions of `WebsocketConsumer` class from `django-channels`
+Just like `urls.py` a file containing routes for web-sockets to corresponding extentions of `AsyncWebsocketConsumer` class from `django-channels`
 
 ##### 1.4 runapscheduler.py
 - started as command in the `entrypoint.sh` via `python3 manage.py runapscheduler --test &`, this runs in a seperate task
@@ -48,7 +49,7 @@ It is the app handling execution of EMBA in the [boundedexecor.py](https://githu
 
 ##### 2.1 boundedexecutor
 The `BoundedExecutor` class is basically an extended wrapper for pythons `ThreadPoolExecutor` to support a selectable finite upper bound for running processes. Internally it uses additional `BoundedSemaphore` to track the current load, on `submit()` the semaphore is decremented and on finished process incremented.\
-On `submit_firmware`, the `Archiver` class is used to unpack the selected firmware to a new directory and also starting the `emba.sh` process with the blocking `subprocess.call`.\
+On `submit_*`, the `Archiver` class is used to execute all higher processing tasks with the blocking `subprocess.call`.\
 Methods are documented properly in `embark/uploader/boundedExecutor.py`
 
 
@@ -60,11 +61,19 @@ Methods are documented properly in `embark/uploader/archiver.py`
 
 Unit tests labeled as `test_archiver.py`.
 #### 3 users
+TODO/functionality missing
+##### 3.1 changing password
 #### 4 reporter
+Basically wrapps all of EMBAs Report directory into something that can be accessed.
+!! Should be swapped with EMBArks own reporting soon instead of serving dynamic files
 #### 5 dashboard
+Application for all dashboard pages which are dedicated to Query->process->display
+#### 6 porter
+Importing exporting application
+! still in work
 
 ### Frontend
-* **embaServiceDashboard.js:**
+* **ServiceDashboard.js:**
 This script running on client side, takes the messages sent via websocket, to show live information about running emba processes in the backend. Currently, it displays the percentage, the current module as well as the current phase, the emba process is currently in. For each emba process it shows a container with this information labeled by the firmware name.
   ```
   - `Socket.onmessage`: After the socket connection is established and once the socket provides message this function helps in binding the messages to 
@@ -126,9 +135,6 @@ We use a MySql database as default db of our Django application. It is a part of
 2. As a consequence of point 1,  this database stores locations and respective commands for firmwares.
 3. It also acts as datastore of results after the processing.
 
-#### Setup([Refer to Build Documentation](https://github.com/e-m-b-a/embark/wiki/Build-EMBArk))
-`docker-compose` takes care of all the setup. Relying on the .env file for config.
-
 
 ### Redis
 We also use a Redis DB for caching intermediate results and events from various `emba.sh` runs. These events are not persisted permanently.
@@ -136,7 +142,6 @@ Redis is mostly used as queue to store these events till they are pushed to be d
 
 #### Setup([Refer to Build Documentation](https://github.com/e-m-b-a/embark/wiki/Build-EMBArk))
 `docker-compose` takes care of all the setup. The variables inside `.env` are required to access redis container.
-
 
 
 ## uwsgi
@@ -147,13 +152,13 @@ For live data exchange between server and client, the Django framework provides 
 
 
 
-
 ## Guidelines
 
 ### testing
+!! Work in progress
 The project uses the django testing environment.
 To write your own unittest you need a python file labeled `test_`. Within there need to be class extending `TestCase`.
-On test execution all methodes in test classes are invoked an run.\
+On test execution all methods in test classes are invoked an run.\
 #### Existing test cases:
 - `test_archiver.py`: For testing `Archiver` class in `embark/uploader/archiver.py`
 - `test_boundedExecutor.py`: For testing `BoundedExecutor` class in `embark/uploader/boundedExecutor.py`
@@ -166,7 +171,7 @@ You are encouraged to run the tests locally beforehand.
 ## logging and debugging
 For logging use djangos logging environment.  
 Configuration can be found in `embark/settings.py` as `LOGGING`.
-Logs can be inspected at `embark/**.log`
+Logs can be inspected at `embark/*.log`
 
 For further reading see [how to logging](https://docs.python.org/3/howto/logging.html).
 
