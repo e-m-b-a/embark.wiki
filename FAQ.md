@@ -1,6 +1,6 @@
 ### Q: Is *EMBArk* more powerful compared to *EMBA*?
 
-A: *EMBArk* and *EMBA* are a team. EMBA is the backend (doing the firmware testing) and *EMBArk* is the intelligent and beautiful enterprise frontend.
+A: *EMBArk* and *EMBA* are a team. *EMBA* is the backend (doing the firmware testing) and *EMBArk* is the intelligent and beautiful enterprise frontend.
 
 ***
 
