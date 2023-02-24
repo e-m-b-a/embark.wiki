@@ -6,7 +6,7 @@ A: *EMBArk* and *EMBA* are a team. *EMBA* is the backend (doing the firmware tes
 
 ### Q: Is there a timeline for the first stable release?
 
-A: Nope.
+A: We are getting there^^
 
 ***
 
