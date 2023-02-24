@@ -4,14 +4,14 @@
 ![dashboard3](static/images/aggregated_dashboard_03.png)
 
 ## Firmware upload
-![upload1](static/images/firmware_upload_01.png)
-![upload2](static/images/firmware_upload_02.png)
+![image](https://user-images.githubusercontent.com/62940240/221152293-4a7692e9-dd05-418f-972e-3cd345f0898e.png)
+![image](https://user-images.githubusercontent.com/62940240/221152631-577cc0b8-99e0-41fb-abb0-31c945e610a3.png)
+![image](https://user-images.githubusercontent.com/62940240/221152811-7d9cb9c1-82e1-4a2b-b075-b5b9265c53e5.png)
 
 
 
 ## Firmware scan configuration
-![scan1](static/images/firmware_scan_conf_01.png)
-![scan2](static/images/firmware_scan_conf_02.png)
+![image](https://user-images.githubusercontent.com/62940240/221153333-6cabd127-be02-4f32-b80d-acee09717d8c.png)
 
 ## Firmware scan status
 ![scanstatus](static/images/scan_status.png)
