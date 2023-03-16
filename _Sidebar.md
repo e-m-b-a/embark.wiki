@@ -17,6 +17,6 @@
   - **[Internals](EMBArk-internals)**
   - **[Testing](Testing)**
 - **[FAQ](./FAQ)**
-- **[Sponsor](https://github.com/sponsors/e-m-b-a)**
+- **[Sponsoring EMBArk](https://github.com/sponsors/e-m-b-a)**
 - **[AMOS project archive](AMOS-project-archive)**
 - **[EMBA firmware scanning backend](https://github.com/e-m-b-a/emba)**
