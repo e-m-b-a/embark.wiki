@@ -9,6 +9,7 @@
   - **[Updating_EMBA](Installation#Updating_EMBA)**
   - **[Manual installation](Build-embark)**
 - **[Usage](User-Documentation)**
+  - **[Expert-Mode](expert-mode)**
 - **[Development](Overview)**
   - **[Overview](Overview)**
   - **[Dev-mode](Dev-mode)**
