@@ -43,3 +43,7 @@ To learn [more](./Development/Overview)
 EMBA is integrated as a submodule into EMBArk and must be controlled separately. 
 `sudo git submodule update --remote --merge` to pull overwrite local changes and update to the currently used release version.
 You may always use the most recent version of EMBA by manually checking-out EMBA:main (`cd emba && git checkout master`)
+
+## WSL 4 devs
+
+`sudo -E PATH="$PATH" ./installer.sh -Fs`
