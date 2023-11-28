@@ -1,3 +1,8 @@
+# Built for the whole team
+EMBArk restricts access to files and objects based on the user.
+Results can be hidden/archived with one click to further restrict access to sensitive information.
+Per default all results are accessible by other users.
+
 ## Main dashboard
 ![dashboard1](static/images/aggregated_dashboard_01.png)
 ![dashboard2](static/images/aggregated_dashboard_02.png)
