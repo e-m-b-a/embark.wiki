@@ -6,7 +6,7 @@ EMBArk is using EMBA with a lot of other tools in the background. The needed sys
 * VMware running Ubuntu 22.04 LTS (Rec. Server version)
 * RAM: 8GB-32GB
 * Processors: 4-12 CPUs
-* Hard disk: 20GB-100GB(Rec.100+GB)
+* Hard disk: minimum 20GB(Rec.100+GB)
 * Isolated or otherwise secure network(Rec.NAT)
 
 ## Automatic installation on Ubuntu
@@ -38,12 +38,13 @@ You may use `-F` to install Embark for easy use as a Developer. \
 This installs dependencies only and lets you run the Django Embark Web-server directly on your host machine while isolating EMBA properly from your host. \
 To learn [more](./Development/Overview)
 
+### `-s` Without EMBA
+installs only the EMBArk server and its resources for usage.
+May be used once there is a issue with the installation of EMBA.
+
+
 ## Updating EMBA
 
 EMBA is integrated as a submodule into EMBArk and must be controlled separately. 
-`sudo git submodule update --remote --merge` to pull overwrite local changes and update to the currently used release version.
-You may always use the most recent version of EMBA by manually checking-out EMBA:main (`cd emba && git checkout master`)
-
-## WSL 4 devs
-
-`sudo -E PATH="$PATH" ./installer.sh -Fs`
+`sudo git submodule update [--remote --merge]` to pull overwrite local changes and update to the currently used release version.
+You may always use the most recent version of EMBA by manually checking-out EMBA:main
