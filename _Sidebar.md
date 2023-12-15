@@ -1,4 +1,6 @@
 - **[Home](https://github.com/e-m-b-a/embark/wiki)**
+  - **[Referring sites and talks](https://github.com/e-m-b-a/emba/wiki/Referring-sites-and-talks)**
+  - **[Your Feedback](https://github.com/e-m-b-a/emba/wiki/User-feedback)**
 - **[Feature overview](Feature-overview)**
   - **[Architecture](EMBArk-architecture)**
   - **[Tracking](Tracking)**
