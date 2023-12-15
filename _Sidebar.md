@@ -1,4 +1,5 @@
 - **[Home](https://github.com/e-m-b-a/embark/wiki)**
+  - **[Publications](https://github.com/e-m-b-a/emba/wiki#publications-talks-and-live-demos)**
   - **[Referring sites and talks](https://github.com/e-m-b-a/emba/wiki/Referring-sites-and-talks)**
   - **[Your Feedback](https://github.com/e-m-b-a/emba/wiki/User-feedback)**
 - **[Feature overview](Feature-overview)**
