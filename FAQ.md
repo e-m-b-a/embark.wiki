@@ -4,12 +4,6 @@ A: *EMBArk* and *EMBA* are a team. *EMBA* is the backend (doing the firmware tes
 
 ***
 
-### Q: Is there a timeline for the first stable release?
-
-A: We are getting there^^
-
-***
-
 ### Q: I found a bug in *EMBArk*. How can I report it?
 
 A: Great. Fix it and open a pull request or open an issue [here](https://github.com/e-m-b-a/embark/issues).
