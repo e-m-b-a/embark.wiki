@@ -16,7 +16,7 @@ To install all necessary applications on the host for *EMBArk*, you only have to
 `cd embark`\
 `./installer.sh`
 ---
-![install](static/images/install-02.png)
+![image](https://github.com/e-m-b-a/embark/assets/62940240/8795e532-295e-4617-94b0-11d63475abdd)
 ---
 ### `-d`
 You can use the `-d` switch with the installer to run a typical installation with all needed dependencies. We recommend using this for the initial installation.
