@@ -9,3 +9,4 @@ EMBArk is built for Ubuntu:jammy (at the time of writing this...)
 Important frameworks:
 - Django
 - Bootstrap
+- jQuery
