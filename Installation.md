@@ -4,10 +4,10 @@ We strongly recommend that you run *EMBArk* inside a virtual machine, because th
 
 EMBArk is using EMBA with a lot of other tools in the background. The needed system resources depend on the firmware you are going to analyze. Usually EMBArk runs quite smoothly in the following environment:
 * VMware running Ubuntu 22.04 LTS (Rec. Server version)
-* RAM: 8GB-32GB
-* Processors: 4-12 CPUs
+* RAM: 8GB-32+GB
+* Processors: 4-16+CPUs
 * Hard disk: minimum 20GB(Rec.100+GB)
-* Isolated or otherwise secure network(Rec.NAT)
+* Isolated or otherwise secure network(Rec.NAT, Proxy supported)
 
 ## Automatic installation on Ubuntu
 
