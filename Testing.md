@@ -10,16 +10,15 @@ and follow the according list below.
 
 **These Steps are ALWAYS necessary, since they check the main user-interface**
 
-1. Make sure to run a up-to-date Kali-Linux (we recommend a VM)
+1. Make sure to run a up-to-date Ubuntu-server:jammy (we recommend a VM)
 2. When installing check for installation errors
 3. Manually check setup after installation for:
     * the www-embark user is created
     * the user is in visudo for use of the emba-script
     * EMBA is installed properly `$sudo ./emba/emba.sh -d`
-    * check the symlink (/app)
-    * check the venv
+    * check the python virtual environment (venv)
     * was the .env created correctly
-4. Set Debug option in `run-server.sh`
+4. Set Debug option in `embark/embark/settings/deploy.py`
 5. Run the Server and check the following:
     * register
     * login
@@ -46,6 +45,3 @@ Here we should define some automatic tests (TODO) and check:
 1. user management
 2. admin-pages
 3. EMBA integration (boundedexecutor.py operation)
-
-## Docker
-TODO
