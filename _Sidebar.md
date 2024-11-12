@@ -4,6 +4,7 @@
   - **[Your Feedback](https://github.com/e-m-b-a/emba/wiki/User-feedback)**
 - **[Feature overview](Feature-overview)**
   - **[Architecture](EMBArk-architecture)**
+  - **[Administration](Administration)**
   - **[Tracking](Tracking)**
   - **[Web interface](Web-interface)**
 - **[Installation](Installation)**
