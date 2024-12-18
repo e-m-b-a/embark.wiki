@@ -5,7 +5,7 @@ EMBArk is started by running
 EMBArk lets you set the environment variable `TIME_ZONE`
 to one of the pytz timezone options
 
-`sudo ./run-server.sh [-a <ALIAS/IP>] [-h]`
+`sudo ./run-server.sh [-a <ALIAS/IP>] [-b <ADMIN-IPs>] [-h]`
 which will
 1. start the 2 backend-container
 2. setup the server environment
