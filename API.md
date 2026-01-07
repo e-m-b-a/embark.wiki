@@ -15,3 +15,12 @@ The entire process is also shown in pictures down below
 3. This upload if successful will return a UUID
 
 TODO screenshots
+
+
+### Check Status
+
+The status of the analysis can be checked via this url [http://localhost:8001/status_report/'YourUUID'], you will still need to define "Authorization = 'API key'".
+This returns a link to the report if the report is finished or else a status of the progess as shown down below.
+
+
+TODO screenshots
