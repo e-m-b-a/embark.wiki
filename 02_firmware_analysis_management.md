@@ -1,6 +1,6 @@
 # Chapter 2: Firmware Analysis Management
 
-In [Chapter 1: User Authentication & Authorization](01_user_authentication___authorization_.md), we learned how EMBArk ensures that only the right people can access its powerful tools. Now that we know *who* can use the system, let's explore *what* they do with it: managing the firmware analysis itself.
+In [Chapter 1: User Authentication & Authorization](01_user_authentication___authorization), we learned how EMBArk ensures that only the right people can access its powerful tools. Now that we know *who* can use the system, let's explore *what* they do with it: managing the firmware analysis itself.
 
 Imagine you're an analyst with a new firmware from a device. You need to upload this firmware, tell EMBArk exactly what kind of security checks to perform (e.g., look for specific vulnerabilities, analyze its file system, or check for weak passwords), and then kick off the analysis. While the analysis is running, you want EMBArk to keep track of its progress, and once it's done, store all the results neatly.
 
