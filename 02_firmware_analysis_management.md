@@ -126,7 +126,7 @@ This function creates a new `FirmwareAnalysis` record in the database, linking i
 
 #### 4. Tracking Analysis Progress (Quick Note)
 
-After initiating the scan, you'll be redirected to the EMBArk dashboard. This is where you can monitor the real-time progress of your analysis, a topic we'll explore in detail in [Chapter 3: Real-time Progress Monitoring](03_real_time_progress_monitoring_.md).
+After initiating the scan, you'll be redirected to the EMBArk dashboard. This is where you can monitor the real-time progress of your analysis, a topic we'll explore in detail in [Chapter 3: Real-time Progress Monitoring](03_real_time_progress_monitoring).
 
 ### Under the Hood: The Air Traffic Controller in Action
 
@@ -155,7 +155,7 @@ sequenceDiagram
     Database-->>EMBArk Executor: Status updated
     EMBArk Web Server-->>User: Redirects to Dashboard page
 ```
-Note over EMBArk Web Server: The web server also verifies your permissions as covered in [Chapter 1: User Authentication & Authorization](01_user_authentication___authorization_.md).
+Note over EMBArk Web Server: The web server also verifies your permissions as covered in [Chapter 1: User Authentication & Authorization](01_user_authentication___authorization).
 
 #### Key Components and Code Elements
 
@@ -279,7 +279,7 @@ Note over EMBArk Web Server: The web server also verifies your permissions as co
 
         return bool(emba_fut) # Returns True if successfully submitted
     ```
-    *   `submit_firmware`: This function acts as the chief orchestrator. It prepares the analysis environment (creating specific folders and copying the firmware), then uses `FirmwareAnalysis.construct_emba_command` to build the exact command for EMBA. Finally, it hands this command over to a `BoundedExecutor`. This executor runs the EMBA analysis in the background, keeping the web application responsive. It also starts a `LogReader` to monitor EMBA's progress, which is crucial for [Chapter 3: Real-time Progress Monitoring](03_real_time_progress_monitoring_.md).
+    *   `submit_firmware`: This function acts as the chief orchestrator. It prepares the analysis environment (creating specific folders and copying the firmware), then uses `FirmwareAnalysis.construct_emba_command` to build the exact command for EMBA. Finally, it hands this command over to a `BoundedExecutor`. This executor runs the EMBA analysis in the background, keeping the web application responsive. It also starts a `LogReader` to monitor EMBA's progress, which is crucial for [Chapter 3: Real-time Progress Monitoring](03_real_time_progress_monitoring).
 
 ### Conclusion
 
