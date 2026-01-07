@@ -16,6 +16,7 @@
   - **[Manual installation](Build-embark)**
 - **[Usage](User-Documentation)**
   - **[Expert-Mode](expert-mode)**
+- **[EMBArk-book](embark-book)**
 - **[Development](Overview)**
   - **[Overview](Overview)**
   - **[Dev-mode](Dev-mode)**
