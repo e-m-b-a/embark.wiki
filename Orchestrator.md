@@ -1,25 +1,6 @@
-## Orchestrator
-In this section we will explain the api and the corresponding features.
-For a more detailed or practical view please refere to [https://e-m-b-a.github.io/embark/] for the Swagger UI documentation.
-
-### Getting Started
-1. Login
-2. Go to this page [http://localhost:8001/user/] or via the sidebar.
-3. Generate an api key
-
-### Uploading
-The entire process is also shown in pictures down below
-
-1. The uploader can be accessed via [http://localhost:8001/api/uploader]
-2. Inside the Headers define "Authorization = 'API key' and inside the body create a field named "file" and as input 'Your File'
-3. This upload if successful will return a UUID
-
-TODO screenshots
-
-### Check Status
-
-The status of the analysis can be checked via this url [http://localhost:8001/status_report/'YourUUID'], you will still need to define "Authorization = 'API key'".
-This returns a link to the report if the report is finished or else a status of the progess as shown down below.
-
-
-TODO screenshots
+## Getting Started
+1. The orchestrator can be activate and deactivated via the settings field in [localhost:8001/settings/]
+2. You will need to reload the website, afterwards you can reach the orchestrator via [localhost:8001/worker/] or via the corresponding tab in the sidebar
+3. You can now add a configuration, this config servers for an ip range meaning a range of workers
+4. Add a config via the corresponding button, you can see the fields in the picture
+5. Given a specific ip range and the needed ssh credentials workers will be scanned and listed
