@@ -382,7 +382,8 @@ EMBArk is built using Django, a powerful Python web framework. Django provides m
 
 User Authentication and Authorization are the bedrock of EMBArk's security. They ensure that your identity is verified (authentication) and that you only have access to the parts of the system you're supposed to (authorization). From simple logins to API keys for automation, EMBArk leverages robust mechanisms to protect its sensitive firmware analysis data.
 
-In the next chapter, we'll dive into the core functionality of EMBArk: [Firmware Analysis Management](02_firmware_analysis_management_.md). You'll learn how EMBArk handles the firmware itself, from uploading to initiating complex analysis processes.
+In the next chapter, we'll dive into the core functionality of EMBArk: [Firmware Analysis Management
+](02_firmware_analysis_management). You'll learn how EMBArk handles the firmware itself, from uploading to initiating complex analysis processes.
 
 ---
 
