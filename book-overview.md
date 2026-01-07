@@ -55,23 +55,23 @@ flowchart TD
 ## Chapters
 
 1. [User Authentication & Authorization
-](01_user_authentication___authorization_.md)
+](01_user_authentication___authorization)
 2. [Firmware Analysis Management
-](02_firmware_analysis_management_.md)
+](02_firmware_analysis_management)
 3. [Real-time Progress Monitoring
-](03_real_time_progress_monitoring_.md)
+](03_real_time_progress_monitoring)
 4. [Reporting & Visualization
-](04_reporting___visualization_.md)
+](04_reporting___visualization)
 5. [EMBA Backend Integration
-](05_emba_backend_integration_.md)
+](05_emba_backend_integration)
 6. [Worker Node Orchestration
-](06_worker_node_orchestration_.md)
+](06_worker_node_orchestration)
 7. [Background Task Execution
-](07_background_task_execution_.md)
+](07_background_task_execution)
 8. [Data Models (Persistence Layer)
-](08_data_models__persistence_layer__.md)
+](08_data_models__persistence_layer)
 9. [Deployment & Environment Setup
-](09_deployment___environment_setup_.md)
+](09_deployment___environment_setup)
 
 ---
 
