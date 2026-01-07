@@ -7,6 +7,8 @@
   - **[Administration](Administration)**
   - **[Tracking](Tracking)**
   - **[Web interface](Web-interface)**
+  - **[API](API)**
+  - **[Orchestrator](Orchestrator)**
 - **[Installation](Installation)**
   - **[Prerequisites](Installation#prerequisites)**
   - **[Automated installation](Installation#classic-installation)**
