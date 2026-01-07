@@ -1,6 +1,6 @@
 ## Orchestrator
 In this section we will explain the api and the corresponding features.
-For a more detailed or practical view please refere to [https://e-m-b-a.github.io/embark/] for the Swagger UI documentation.
+For a more detailed or practical view please refere to [https://e-m-b-a.github.io/embark/](https://e-m-b-a.github.io/embark/) for the Swagger UI documentation.
 
 ### Getting Started
 1. Login
